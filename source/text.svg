@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 400" width="1400" height="400">
+  <!-- Live text, converted to outlines by tools/outline-text.sh. Never ship this file. -->
+  <text id="wordmark" x="0" y="100" font-family="Montserrat" font-weight="700" font-size="100" letter-spacing="-2"><tspan id="wm-yaan" fill="#0F3460">Yaan</tspan><tspan id="wm-ex" fill="#FF7A00">Ex</tspan></text>
+  <text id="tagline" x="0" y="250" font-family="Montserrat" font-weight="500" font-size="100" letter-spacing="0" fill="#6B7280">Built on trust. Defined by solutions.</text>
+  <text id="r-height" x="0" y="380" font-family="Montserrat" font-weight="700" font-size="100" letter-spacing="-2" fill="#0F3460">r</text>
+</svg>
